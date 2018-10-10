@@ -28,3 +28,11 @@ Run build.sh and wait. That will build EVERYTHING, and you'll come back and mess
 You can test the image you've build with QEMU on your desktop machine (whatever OS it may be) - See https://github.com/rollerderby/pi-test for instructions on setting up a virtual environment
 
 ## Copying the image
+
+Browse to http://_builder_/pi/ and there will be a directory called YYYY-MM-DD-piscore. Go into that directory, and then go into 'export-image' and copy the link to YYYY-MM-DD-piscore-4GB.img.  Use wget or curl to download the image to the machine you're running QEMU on (or, to the machine you are going to use to burn it to a SD card)
+
+### Running QEMU
+
+Follow the instructions in https://github.com/rollerderby/pi-test to test the img in a VM.  It will look something like this when starting:
+
+![](https://i.imgur.com/WNa6sRP.png)
